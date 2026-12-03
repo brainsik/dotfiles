@@ -7,6 +7,12 @@
 # shellcheck disable=all
 
 #
+# general telemetry
+#
+export DO_NOT_TRACK=1
+export OTEL_SDK_DISABLED=true
+
+#
 # Zim
 #
 
