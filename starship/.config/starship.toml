@@ -1,6 +1,6 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-format = '$hostname$username$all'
+format = '$env_var$hostname$username$all'
 
 [character]
 success_symbol = '[❯](cyan)'
@@ -9,8 +9,13 @@ success_symbol = '[❯](cyan)'
 style_user = "bold green"
 detect_env_vars = ['!SSH_CONNECTION', 'SUDO_USER']
 
+[env_var.REX_BLOCK]
+format = '🦖 '
+
 [hostname]
 ssh_symbol = "📞 "
+ssh_only = false
+detect_env_vars = ['SSH_CLIENT', 'REX_BLOCK']
 style = "bold bright-purple"
 format = '[$ssh_symbol$hostname]($style) ← '
 
