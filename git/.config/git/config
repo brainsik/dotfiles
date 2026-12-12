@@ -2,7 +2,7 @@
 [user]
 	name = jeremy avnet
 	email = brainsik@users.noreply.github.com
-	signingkey = ~/.ssh/GitHub.pub
+	signingkey = ~/.ssh/GitHub-p384.pub
 [github]
 	user = brainsik
 
